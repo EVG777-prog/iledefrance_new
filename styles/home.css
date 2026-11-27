@@ -105,6 +105,25 @@
   color: var(--main);
   font-weight: 600;
 }
+.badge-pill .stars {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2px;
+  width: 68px;
+}
+.badge-pill .stars img {
+  flex: 0 0 12px;
+  width: 12px;
+  height: 12px;
+}
+.badge-pill .count {
+  text-align: center;
+}
+.badge-pill .google-logo {
+  width: 60px;
+  height: auto;
+}
 
 .intro-title {
   color: var(--onsurface);
@@ -1193,6 +1212,9 @@
   .badge-pill {
     font-size: 16px;
     padding: 4px 16px 4px 4px;
+  }
+  .badge-pill .count {
+    font-size: 14px;
   }
 
   .avatar-stack {

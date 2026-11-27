@@ -116,7 +116,7 @@
   font-weight: inherit;
 }
 .group-rows .yt-icon {
-  color: #ff0000;
+  color: var(--main);
   display: inline-flex;
   vertical-align: middle;
   position: relative;
