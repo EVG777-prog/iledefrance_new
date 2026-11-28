@@ -3,9 +3,6 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   row-gap: 32px;
-  max-width: var(--wrap);
-  margin: 0 auto;
-  padding: 64px 0 0;
 }
 
 .payment-head {
@@ -142,7 +139,8 @@
   width: 16px;
   height: 12px;
   flex: 0 0 16px;
-  background: url('../assets/icons/icon_list_bullet.svg') center / contain no-repeat;
+  background: url('../assets/icons/icon_list_bullet.svg') center / contain
+    no-repeat;
 }
 .payment-row {
   order: 4;
@@ -177,11 +175,6 @@
   }
 }
 @media (max-width: 620px) {
-  .payment-page {
-    row-gap: 32px;
-    padding: 32px 0 0;
-  }
-
   .payment-note {
     font-size: 16px;
   }
@@ -195,7 +188,6 @@
   .payment-grid {
     grid-row: 3;
     grid-template-columns: 1fr;
-    grid-auto-rows: auto;
     gap: 12px;
     margin-top: -12px;
   }
@@ -206,7 +198,6 @@
   }
 
   .payment-card {
-    border-radius: 32px;
     padding: 28px;
   }
   .payment-card::before {
@@ -222,20 +213,12 @@
     font-size: 12px;
   }
   .payment-count {
-    padding: 8px 12px;
     font-size: 12px;
   }
   .payment-price {
     font-size: 22px;
   }
   .payment-button {
-    height: 47px;
-    padding: 10px 24px 12px;
     font-size: 18px;
-  }
-  .payment-row {
-    margin-top: 16px;
-    padding-top: 0;
-    gap: 12px;
   }
 }

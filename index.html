@@ -33,8 +33,15 @@
   </head>
   <body>
     <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M5TMTHSG"
-      height="0" width="0" style="display: none; visibility: hidden"></iframe></noscript>
+    <!-- prettier-ignore -->
+    <noscript>
+      <iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-M5TMTHSG"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe>
+    </noscript>
     <!-- End Google Tag Manager (noscript) -->
     <!-- ================= HEADER ================= -->
     <header class="site-header">
@@ -222,18 +229,9 @@
             rel="noopener"
           >
             <div class="avatar-stack">
-              <span
-                class="a1"
-                style="background-image: url('assets/pictures/intro-photo_1.png');"
-              ></span>
-              <span
-                class="a2"
-                style="background-image: url('assets/pictures/intro-photo_2.png');"
-              ></span>
-              <span
-                class="a3"
-                style="background-image: url('assets/pictures/intro-photo_3.png');"
-              ></span>
+              <span class="a1"></span>
+              <span class="a2"></span>
+              <span class="a3"></span>
             </div>
             <span class="stars" aria-label="5 зірок">
               <img src="assets/icons/icon-star.svg" alt="" />
@@ -243,7 +241,11 @@
               <img src="assets/icons/icon-star.svg" alt="" />
             </span>
             <span class="count">274 відгуків</span>
-            <img class="google-logo" src="assets/icons/icon-google-logo.svg" alt="Google" />
+            <img
+              class="google-logo"
+              src="assets/icons/icon-google-logo.svg"
+              alt="Google"
+            />
           </a>
           <h1 class="intro-title">
             Île-de-France – онлайн школа французької мови
@@ -275,7 +277,9 @@
                   src="assets/icons/icon_list_bullet.svg"
                   alt="Позначка списку"
                 />
-                <span class="feature-label-desktop">живі заняття з викладачем</span>
+                <span class="feature-label-desktop"
+                  >живі заняття з викладачем</span
+                >
                 <span class="feature-label-mobile">живі заняття</span>
               </span>
               <span class="feature-pill">
@@ -283,7 +287,9 @@
                   src="assets/icons/icon_list_bullet.svg"
                   alt="Позначка списку"
                 />
-                <span class="feature-label-desktop">комунікативна методика</span>
+                <span class="feature-label-desktop"
+                  >комунікативна методика</span
+                >
                 <span class="feature-label-mobile">багато розмов</span>
               </span>
             </div>
@@ -819,17 +825,37 @@
         <form class="booking-form" id="booking-form" novalidate>
           <div class="booking-row">
             <div class="booking-field" data-field="name">
-              <label for="booking-name">Ваше ім’я<span class="req">*</span></label>
-              <input type="text" id="booking-name" name="name" placeholder="Введіть ваше ім’я" required />
+              <label for="booking-name"
+                >Ваше ім’я<span class="req">*</span></label
+              >
+              <input
+                type="text"
+                id="booking-name"
+                name="name"
+                placeholder="Введіть ваше ім’я"
+                required
+              />
             </div>
             <div class="booking-field" data-field="telegram">
-              <label for="booking-telegram">Ваш телефон або нік в Telegram<span class="req">*</span></label>
-              <input type="text" id="booking-telegram" name="telegram" placeholder="Введіть ваші контактні дані" required />
+              <label for="booking-telegram"
+                >Ваш телефон або нік в Telegram<span class="req">*</span></label
+              >
+              <input
+                type="text"
+                id="booking-telegram"
+                name="telegram"
+                placeholder="Введіть ваші контактні дані"
+                required
+              />
             </div>
           </div>
           <div class="booking-row">
             <div class="booking-field" data-field="experience">
-              <label for="booking-experience">Ви раніше вивчали французьку мову?<span class="req">*</span></label>
+              <label for="booking-experience"
+                >Ви раніше вивчали французьку мову?<span class="req"
+                  >*</span
+                ></label
+              >
               <div class="booking-select-wrap">
                 <select id="booking-experience" name="experience" required>
                   <option value="none" selected>Ні, потрібно з нуля</option>
@@ -840,22 +866,52 @@
                   <option value="c1-plus">Так, рівень C1+</option>
                   <option value="unknown">Так, але не знаю свій рівень</option>
                 </select>
-                <svg class="booking-select-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6" /></svg>
+                <svg
+                  class="booking-select-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                >
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
               </div>
             </div>
             <div class="booking-field" data-field="format">
-              <label for="booking-format">Формат навчання<span class="req">*</span></label>
+              <label for="booking-format"
+                >Формат навчання<span class="req">*</span></label
+              >
               <div class="booking-select-wrap">
                 <select id="booking-format" name="format" required>
                   <option value="mini-group">Мінігрупа</option>
                   <option value="individual">Індивідуальні заняття</option>
                 </select>
-                <svg class="booking-select-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6" /></svg>
+                <svg
+                  class="booking-select-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                >
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
               </div>
             </div>
           </div>
-          <p class="booking-agreement">*Натискаючи на кнопку “Залишити заявку” ви погоджуєтеся з умовами <a href="assets/documents/offer-students.pdf" target="_blank" rel="noopener noreferrer">Публічної оферти</a></p>
-          <button type="submit" class="btn btn-orange booking-submit">Записатися на урок</button>
+          <p class="booking-agreement">
+            *Натискаючи на кнопку “Залишити заявку” ви погоджуєтеся з умовами
+            <a
+              href="assets/documents/offer-students.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Публічної оферти</a
+            >
+          </p>
+          <button type="submit" class="btn btn-orange booking-submit">
+            Записатися на урок
+          </button>
         </form>
       </div>
     </div>

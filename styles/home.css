@@ -88,7 +88,6 @@
   width: 32px;
   height: 32px;
   border-radius: 0;
-  /* border: 2px solid var(--white); */
   margin-left: -12px;
   background-size: cover;
   background-position: center;
@@ -96,10 +95,14 @@
 .avatar-stack span:first-child {
   margin-left: 0;
 }
-.a1,
-.a2,
+.a1 {
+  background-image: url('../assets/pictures/intro-photo_1.png');
+}
+.a2 {
+  background-image: url('../assets/pictures/intro-photo_2.png');
+}
 .a3 {
-  background-color: transparent;
+  background-image: url('../assets/pictures/intro-photo_3.png');
 }
 .badge-pill b {
   color: var(--main);
@@ -263,13 +266,11 @@
   width: fit-content;
   align-items: center;
   gap: 8px;
-  /* border: 1px solid var(--main); */
   border-radius: var(--radius-control);
   background: var(--white);
   color: var(--main);
   padding: 8px 16px;
   font-size: var(--text-md);
-  /* font-size: var(--text-sm); */
   font-weight: 400;
   white-space: nowrap;
   color: var(--main);
@@ -352,7 +353,6 @@
   border-radius: 9px;
   align-items: center;
   justify-content: center;
-  /* background: var(--main); */
   color: var(--accent);
   font-size: 20px;
   line-height: 1;
@@ -789,15 +789,12 @@
 }
 .cert-card p {
   font-size: var(--text-lg);
-  /* line-height: 1.65; */
   color: var(--grey-dark);
-  /* margin-top: 16px; */
   position: relative;
   z-index: 2;
   margin: 8px 0 0 0;
 }
 .cert-meta {
-  /* margin-top: 16px; */
   position: relative;
   z-index: 2;
   margin: 12px 0 0 0;
@@ -934,7 +931,6 @@
   z-index: 2;
 }
 .club-item {
-  /* margin-top: 24px; */
   padding: 6px 0 0 0;
   position: relative;
   z-index: 2;
@@ -1050,10 +1046,6 @@
   .intro-sub {
     margin-top: 20px;
     font-size: var(--text-md);
-  }
-
-  .feature-pills {
-    gap: 8px;
   }
 
   .feature-pill {
@@ -1222,22 +1214,8 @@
     font-size: 14px;
   }
 
-  .avatar-stack {
-    display: flex;
-  }
-
-  .avatar-stack span {
-    width: 32px;
-    height: 32px;
-  }
-
   .intro-title {
-    margin-top: 64px;
     font-size: 24px;
-  }
-
-  .intro-title span {
-    color: var(--onsurface);
   }
 
   .intro-sub {
@@ -1296,11 +1274,15 @@
   .challenges-photo {
     height: 239px;
     min-height: 0; /* перебиваем min-height: 340px из блока на 1100px */
+    padding: 12px;
+    border-radius: 32px;
   }
 
   .challenges-photo img {
     min-height: 0;
     object-position: center 5%;
+    border-radius: 24px;
+    object-fit: contain;
   }
 
   .challenges-card {
@@ -1330,16 +1312,6 @@
 
   .challenges-card p {
     font-size: 16px;
-  }
-
-  .challenges-photo {
-    padding: 12px;
-    border-radius: 32px;
-  }
-
-  .challenges-photo img {
-    border-radius: 24px;
-    object-fit: contain;
   }
 
   .why-us-inner {
@@ -1500,9 +1472,7 @@
   }
 
   .rates-note {
-    /* gap: 2px; */
     margin-top: 8px;
-    font-size: var(--text-md);
   }
 
   .rates-bonus,
@@ -1564,7 +1534,6 @@
   .carousel-arrows button img {
     max-width: 110%;
     width: 110%;
-    /* height: 150%; */
   }
 
   .teachers-grid {
@@ -1621,11 +1590,9 @@
 
   .cert-card p {
     font-size: 16px;
-    margin: 8px 0 0 0;
   }
 
   .cert-meta {
-    /* margin-top: 16px; */
     position: relative;
     z-index: 2;
     margin: 12px 0 0 0;
@@ -1636,7 +1603,6 @@
     align-items: flex-start;
     gap: 8px;
     font-size: 16px;
-    /* line-height: 1.4; */
     margin: 8px 0 0 0;
   }
 
