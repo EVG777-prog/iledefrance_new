@@ -1108,15 +1108,13 @@
     letter-spacing: normal;
   }
 
-  /* Temporarily disabled: keep the desktop feature text on mobile too.
-  .feature-label-desktop {
+  .feature-row:nth-child(2) .feature-pill:first-child .feature-label-desktop {
     display: none;
   }
 
-  .feature-label-mobile {
+  .feature-row:nth-child(2) .feature-pill:first-child .feature-label-mobile {
     display: inline;
   }
-  */
 
   .why-title,
   .why-us-inner {
