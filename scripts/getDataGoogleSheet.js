@@ -163,22 +163,23 @@ async function getTeachers(pageTitle) {
 }
 
 async function getCountGoogleReviews() {
-  if (!SHEET_ID) return [];
+  if (!SHEET_ID) return null;
 
   if (cachedCountGoogleReviews === null) {
     try {
-      // Ваш код для получения данных, например, запрос к серверу
       const dataCountGoogleReviews = await getDataFromGoogleSheet(
         'Settings',
         'B1:B1',
         SHEET_ID
       );
-      const data = dataCountGoogleReviews.values;
+      const value = dataCountGoogleReviews?.values?.[0]?.[0];
+      const count = Number(value);
+      if (!Number.isFinite(count) || count < 0) return null;
 
-      cachedCountGoogleReviews = data; // Кэшируем данные
+      cachedCountGoogleReviews = count;
     } catch (error) {
       console.error('Error fetching data:', error);
-      return 100;
+      return null;
     }
   }
   return cachedCountGoogleReviews;
