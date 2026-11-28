@@ -1108,6 +1108,7 @@
     letter-spacing: normal;
   }
 
+  /* Temporarily disabled: keep the desktop feature text on mobile too.
   .feature-label-desktop {
     display: none;
   }
@@ -1115,6 +1116,7 @@
   .feature-label-mobile {
     display: inline;
   }
+  */
 
   .why-title,
   .why-us-inner {
