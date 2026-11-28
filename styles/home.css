@@ -307,8 +307,9 @@
   display: none;
 }
 .why-title {
-  width: calc(100% + 80px);
-  margin: 0 -40px 32px;
+  width: 100%;
+  max-width: var(--wrap);
+  margin: 0 auto 32px;
   color: #000;
   text-align: center;
 }
@@ -316,8 +317,9 @@
   color: var(--main);
 }
 .why-us-inner {
-  width: calc(100% + 80px);
-  margin: 0 -40px;
+  width: 100%;
+  max-width: var(--wrap);
+  margin: 0 auto;
   display: grid;
   grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
   gap: 24px;
@@ -373,6 +375,7 @@
 .why-photo {
   width: 100%;
   max-width: 437px;
+  justify-self: end;
   aspect-ratio: 437 / 536;
   box-sizing: border-box;
   padding: 16px;
@@ -728,8 +731,9 @@
   padding: 100px 0 0;
 }
 .cert-grid {
-  width: calc(100% + 80px);
-  margin: 0 -40px;
+  width: 100%;
+  max-width: var(--wrap);
+  margin: 0 auto;
   display: grid;
   grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
   gap: 32px;
@@ -848,6 +852,7 @@
   width: 553px;
   height: 336px;
   max-width: 100%;
+  justify-self: end;
 }
 .cert-visual-mobile {
   display: none;
