@@ -1,85 +1,44 @@
 const reviews = [
   {
+    name: 'Валерія',
+    level: 'В2',
+    review:
+      'Задоволена навчанням у школі ✨ Дуже подобаються заняття з викладачем Лолітою - приємна, в міру вимоглива, прекрасно володіє мовою та має чудову вимову. Вміє зацікавити предметом та урізноманітнити процес навчання за допомогою різноманітних видів активностей💫',
+    avatar: '../assets/icons/icon_reviews_1.svg',
+  },
+  {
+    name: 'Вікторія',
+    level: 'В2',
+    review:
+      'Класна школа! Адміністратори добре організовують навчання. Завдяки місячній підписці, є гнучкість у підборі групи і вчителя. Я вивчаю французьку і дуже задоволена, рекомендую',
+    avatar: '../assets/icons/icon_reviews_2.svg',
+  },
+  {
+    name: 'Світлана',
+    level: 'В2',
+    review:
+      'Я хочу подякувати адміністрації онлайн школи за дуже гарний підхід до учнів. Також хочу подякувати вчителю Лоліті за її високий професійний рівень французької мови. Я буду рекомендувати знайомим навчатись саме тут. Дуже дякую.',
+    avatar: '../assets/icons/icon_reviews_3.svg',
+  },
+  {
+    name: 'Марина',
+    level: 'В2',
+    review:
+      'Я займаюсь індивідуально з Маргаритою і в захваті від навчання. Чудова школа французької мови!',
+    avatar: '../assets/icons/icon_reviews_4.svg',
+  },
+  {
     name: 'Марія',
+    level: 'В2',
+    review:
+      'Важаю вашу школу чудовою та ціні приємні. Мені подобається наша вчителька та методи викладання, наша невелика група теж дуже класна. Я буду вчити французьку з вами 100%, бо ви 10/10.',
+    avatar: '../assets/icons/icon_reviews_5.svg',
+  },
+  {
+    name: 'Катерина',
     level: 'В2',
     review:
       'Задоволена вашою школою та викладачем, бо бачу свої результати у французькій мові, здала на 82 Delf 1, і не тільки у мові, багато цікавого взнала про історію і культуру Франції. Дякую вам за мої знання!',
-    avatar: '../assets/pictures/reviews-photo_1.png',
-  },
-  {
-    name: 'Марія',
-    level: 'В2',
-    review:
-      'Вважаю вашу школу чудовою та ціни приємні. Мені подобається наша вчителька та методи викладання, наша невеличка група теж дуже класна. Я буду вчити французьку з вами 100%, бо ви 10/10.',
-    avatar: '../assets/pictures/reviews-photo_1.png',
-  },
-  {
-    name: 'Марія',
-    level: 'В2',
-    review:
-      'Вважаю вашу школу чудовою та ціни приємні. Мені подобається наша вчителька та методи викладання, наша невеличка група теж дуже класна. Я буду вчити французьку з вами 100%, бо ви 10/10.',
-    avatar: '../assets/pictures/reviews-photo_1.png',
-  },
-  {
-    name: 'Марія',
-    level: 'В2',
-    review:
-      'Вважаю вашу школу чудовою та ціни приємні. Мені подобається наша вчителька та методи викладання, наша невеличка група теж дуже класна. Я буду вчити французьку з вами 100%, бо ви 10/10.',
-    avatar: '../assets/pictures/reviews-photo_1.png',
-  },
-  {
-    name: 'Марія',
-    level: 'В2',
-    review:
-      'Вважаю вашу школу чудовою та ціни приємні. Мені подобається наша вчителька та методи викладання, наша невеличка група теж дуже класна. Я буду вчити французьку з вами 100%, бо ви 10/10.',
-    avatar: '../assets/pictures/reviews-photo_1.png',
-  },
-  {
-    name: 'Марія',
-    level: 'В2',
-    review:
-      'Вважаю вашу школу чудовою та ціни приємні. Мені подобається наша вчителька та методи викладання, наша невеличка група теж дуже класна. Я буду вчити французьку з вами 100%, бо ви 10/10.',
-    avatar: '../assets/pictures/reviews-photo_1.png',
+    avatar: '../assets/icons/icon_reviews_6.svg',
   },
 ];
-
-const reviewsGrid = document.querySelector('.reviews-grid');
-
-if (reviewsGrid) {
-  reviews.forEach(({ name, level, review, avatar }) => {
-    const card = document.createElement('article');
-    card.className = 'review-card';
-
-    const decoration = document.createElement('div');
-    decoration.className = 'blob';
-    const decorationImage = document.createElement('img');
-    decorationImage.src = '../assets/pictures/reviews-graphic.svg';
-    decorationImage.alt = 'Декоративна графіка відгуку';
-    decoration.append(decorationImage);
-
-    const text = document.createElement('p');
-    text.className = 'review-text';
-    text.textContent = review;
-
-    const author = document.createElement('div');
-    author.className = 'review-author';
-
-    const avatarElement = document.createElement('span');
-    avatarElement.className = 'review-avatar';
-    avatarElement.style.backgroundImage = `url('${avatar}')`;
-
-    const authorDetails = document.createElement('div');
-    const authorName = document.createElement('h4');
-    authorName.className = 'review-name';
-    authorName.textContent = name;
-
-    const authorLevel = document.createElement('div');
-    authorLevel.className = 'review-level';
-    authorLevel.textContent = `Навчається на рівні ${level}`;
-
-    authorDetails.append(authorName, authorLevel);
-    author.append(avatarElement, authorDetails);
-    card.append(decoration, text, author);
-    reviewsGrid.append(card);
-  });
-}
